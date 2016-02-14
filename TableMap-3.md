@@ -23,3 +23,6 @@ tableMap.moveLeft(game)
 tableMap.moveRight(game)
 
 The basic tableMap.move function won't process collision detection but the other four will.
+
+## Custom maps
+TableMap 3 can load custom maps as of Build 78 of Impulse. This means you can load in maps that you've created in a level editor for use in your game. You can do this by using tableMap.loadMap(file). This will return a Map object.
