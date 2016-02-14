@@ -8,10 +8,18 @@ TableMap 3 is semi-object oriented. This means you will need a Game object creat
 Once you have your Game object, you can easily render the map and player onto the screen. To do this, simply put tableMap.render(game). This will draw your game onto the screen. However, you must keep this updated.
 
 ## Moving the player
-It's easy to move the player in TableMap 3. There are 5 functions. 4 out of 5 implement basic collision detection. Functions:
+It's easy to move the player in TableMap 3. There are 5 functions. 4 out of 5 implement basic collision detection. 
+
+Functions:
+
 tableMap.move(game,x,y)
+
 tableMap.moveUp(game)
+
 tableMap.moveDown(game)
+
 tableMap.moveLeft(game)
+
 tableMap.moveRight(game)
+
 The basic tableMap.move function won't process collision detection but the other four will.
