@@ -6,10 +6,12 @@ The general naming convention for Impulse games is to call the main file 'startg
 
 ## Step 2: The Info File
 Impulse game disks must have an info file called 'info'. This file tells the console about the game. Here is an example for a very simple game.  
-    ```return {  
-        sName = "Example",  
-        sGameFile = "startgame",  
-    ```}  
+```lua
+return {  
+    sName = "Example",  
+    sGameFile = "startgame",  
+}
+```
 Let's break this down. return { and } are needed for this to be a valid info file. sName is the name of the game that will show up in the game explorer. sGameFile is the name of the file that will run the game. The comma signifies the end of that line.
 
 ## Step 3: Add your APIs
